@@ -1,0 +1,53 @@
+[
+  {
+    "nome": "Acer Nitro 5",
+    "perfil": [
+      "gamer",
+      "editor de vídeo"
+    ],
+    "processador": "Intel Core i7-11800H",
+    "ram": "16GB",
+    "ssd": "512GB",
+    "tela": "15.6'' Full HD 144Hz",
+    "gpu": "NVIDIA RTX 3060",
+    "sistema": "Windows 11"
+  },
+  {
+    "nome": "Dell XPS 13",
+    "perfil": [
+      "programador",
+      "empresa de BI"
+    ],
+    "processador": "Intel Core i5-1235U",
+    "ram": "16GB",
+    "ssd": "512GB",
+    "tela": "13.4'' Full HD+",
+    "gpu": "Intel Iris Xe",
+    "sistema": "Windows 11"
+  },
+  {
+    "nome": "MacBook Pro M2",
+    "perfil": [
+      "editor de vídeo",
+      "programador"
+    ],
+    "processador": "Apple M2",
+    "ram": "16GB",
+    "ssd": "1TB",
+    "tela": "13.3'' Retina",
+    "gpu": "Apple GPU 10-core",
+    "sistema": "macOS"
+  },
+  {
+    "nome": "Lenovo ThinkPad E14",
+    "perfil": [
+      "empresa de BI"
+    ],
+    "processador": "AMD Ryzen 7 5700U",
+    "ram": "16GB",
+    "ssd": "512GB",
+    "tela": "14'' Full HD",
+    "gpu": "Radeon Vega",
+    "sistema": "Windows 11"
+  }
+]
